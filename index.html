@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InterN Concept Car</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        color: white;
+      }
+
+      #scene {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+      }
+
+      .overlay {
+        position: relative;
+        z-index: 2;
+        padding: 40px;
+      }
+
+      .hero-copy {
+        max-width: 600px;
+      }
+
+      h1 {
+        font-size: 48px;
+        margin-bottom: 10px;
+      }
+
+      .subtitle {
+        font-size: 18px;
+        margin-bottom: 20px;
+        opacity: 0.8;
+      }
+
+      .build-points {
+        list-style: none;
+        padding: 0;
+      }
+
+      .build-points li {
+        margin-bottom: 8px;
+      }
+
+      /* Highlight role */
+      .role {
+        font-weight: 600;
+        padding: 8px 12px;
+        border-radius: 8px;
+        display: block;        /* FIX: bude pod sebou */
+        margin-top: 8px;
+        width: fit-content;    /* nech nie je full width */
+      }
+
+      .engineer {
+        background: rgba(0, 123, 255, 0.15);
+        color: #4da3ff;
+      }
+
+      .ai {
+        background: rgba(138, 43, 226, 0.15);
+        color: #c084ff;
+      }
+
+      .climbing {
+        background: rgba(40, 167, 69, 0.15);
+        color: #5cd68d;
+      }
+
+      .links {
+        margin-top: 30px;
+      }
+
+      .links a {
+        margin-right: 15px;
+        color: white;
+        text-decoration: none;
+        opacity: 0.7;
+      }
+
+      .links a:hover {
+        opacity: 1;
+      }
+    </style>
+    <script type="module" crossorigin src="/TATROVKA/assets/index-CRN_fYqK.js"></script>
+    <link rel="stylesheet" crossorigin href="/TATROVKA/assets/index-DN0s2FLW.css">
+  </head>
+
+  <body>
+    <div id="app">
+      <canvas id="scene"></canvas>
+
+      <div class="overlay">
+        <div class="hero-copy">
+          <h1>InterN Concept Car</h1>
+          <p class="subtitle">See us at Vienna Startup Expo</p>
+
+          <ul class="build-points" aria-label="Build philosophy">
+            <li>Designed for simple garage assembly.</li>
+            <li>Uses modular parts with basic tools.</li>
+            <li>Built so almost anyone can put it together.</li>
+
+            <li class="role engineer">Master Engineer: StarKing</li>
+            <li class="role ai">Master of AI: Aint</li>
+            <li class="role climbing">Master of TreeClimbing: Zemak</li>
+          </ul>
+        </div>
+
+        <nav class="links" aria-label="Main navigation">
+          <a href="#">Contact</a>
+          <a href="#">Instagram</a>
+          <a href="#">Car Parts</a>
+        </nav>
+      </div>
+    </div>
+
+  </body>
+</html>
